@@ -3,5 +3,5 @@
    ===================================================== */
 
 $('l-reg').href  = LINKS.registro;
-$('l-repo').href = LINKS.repositorio;
+$('l-repo').href = LINKS.evaluaciones;
 $('l-pdf').href  = LINKS.vestimenta;
